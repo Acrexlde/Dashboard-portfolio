@@ -1,0 +1,21 @@
+ Commercial Branch Energy Performance Dashboard
+
+Created a Power BI dashboard using sample/anonymized data to analyze energy consumption across multiple commercial branch locations.
+
+**Tools Used:** Power BI, Excel, Power Query, DAX  
+**Skills Shown:** KPI development, dashboard design, energy intensity analysis, benchmark comparison, business recommendations
+
+**Key Metrics:**
+- Total energy usage
+- Electricity usage
+- Natural gas equivalent energy
+- Energy intensity
+- Electricity percentage
+- Natural gas percentage
+- Location priority score
+
+**Key Insights:**
+- Compared energy usage across multiple locations.
+- Identified locations with higher energy intensity.
+- Used benchmark-style comparisons to support operational recommendations.
+- Built visuals to help prioritize improvement opportunities.
